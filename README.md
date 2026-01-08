@@ -59,8 +59,8 @@ Perfecto para desarrolladores, diseñadores y profesionales tech que quieren des
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/Arjones97/cv-app-template.git
-cd cv-app-template
+git clone https://github.com/Arjones97/interactive-cv-template.git
+cd interactive-cv-template
 
 # 2. Instalar dependencias
 npm install
@@ -118,7 +118,7 @@ npm start
 ### 📂 Estructura del Proyecto
 
 ```
-cv-app-template/
+interactive-cv-template/
 ├── src/
 │   ├── app/
 │   │   ├── app.component.ts      # Lógica principal
@@ -203,7 +203,7 @@ Esto significa que puedes:
 
 ¿Dudas o sugerencias?
 
-- 📫 Abre un [Issue](https://github.com/Arjones97/cv-app-template/issues)
+- 📫 Abre un [Issue](https://github.com/Arjones97/interactive-cv-template/issues)
 - 💬 Comparte tu CV creado con este template
 - ⭐ Da una estrella si te fue útil
 
@@ -243,8 +243,8 @@ Perfect for developers, designers, and tech professionals who want to stand out 
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/Arjones97/cv-app-template.git
-cd cv-app-template
+git clone https://github.com/Arjones97/interactive-cv-template.git
+cd interactive-cv-template
 
 # 2. Install dependencies
 npm install
@@ -302,7 +302,7 @@ You can:
 
 Questions or suggestions?
 
-- 📫 Open an [Issue](https://github.com/Arjones97/cv-app-template/issues)
+- 📫 Open an [Issue](https://github.com/Arjones97/interactive-cv-template/issues)
 - 💬 Share your CV created with this template
 - ⭐ Give a star if you found it useful
 
