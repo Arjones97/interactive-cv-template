@@ -1,0 +1,103 @@
+{
+  "header": {
+    "name": "Tu Nombre Completo",
+    "title": "Tu Título Profesional",
+    "email": "tu.email@ejemplo.com",
+    "phone": "+34 XXX XXX XXX",
+    "location": "Tu Ciudad, País",
+    "linkedin": "linkedin.com/in/tu-usuario",
+    "github": "github.com/tu-usuario"
+  },
+  "nav": {
+    "darkMode": "Modo Oscuro",
+    "lightMode": "Modo Claro",
+    "language": "English",
+    "downloadPDF": "Descargar PDF"
+  },
+  "sections": {
+    "profile": "Perfil Profesional",
+    "experience": "Experiencia Profesional",
+    "education": "Formación Académica",
+    "skills": "Habilidades Técnicas",
+    "languages": "Idiomas"
+  },
+  "profile": {
+    "description": "Describe aquí tu perfil profesional. Menciona tu experiencia, especialización y áreas de interés. Este es un espacio para destacar tus fortalezas y objetivos profesionales."
+  },
+  "experience": {
+    "items": [
+      {
+        "position": "Tu Cargo Actual",
+        "company": "Nombre de la Empresa",
+        "location": "Ciudad, País",
+        "period": "MMM YYYY - Presente",
+        "description": "Descripción breve de tus responsabilidades principales en este puesto.",
+        "achievements": [
+          "Logro o responsabilidad importante número 1",
+          "Logro o responsabilidad importante número 2",
+          "Logro o responsabilidad importante número 3",
+          "Logro o responsabilidad importante número 4"
+        ],
+        "technologies": ["Tecnología 1", "Tecnología 2", "Tecnología 3", "Tecnología 4", "Tecnología 5"]
+      },
+      {
+        "position": "Tu Cargo Anterior",
+        "company": "Nombre de la Empresa Anterior",
+        "location": "Ciudad, País",
+        "period": "MMM YYYY - MMM YYYY",
+        "description": "Descripción de tus responsabilidades en este puesto anterior.",
+        "achievements": [
+          "Proyecto o logro destacado número 1",
+          "Proyecto o logro destacado número 2",
+          "Proyecto o logro destacado número 3"
+        ],
+        "technologies": ["Tecnología A", "Tecnología B", "Tecnología C", "Tecnología D"]
+      }
+    ]
+  },
+  "education": {
+    "items": [
+      {
+        "degree": "Tu Título Académico",
+        "institution": "Nombre de la Institución",
+        "location": "Ciudad, País",
+        "period": "YYYY - YYYY",
+        "description": "Breve descripción de tu formación académica y especialización."
+      }
+    ]
+  },
+  "skills": {
+    "frontend": {
+      "title": "Frontend",
+      "items": ["HTML5", "CSS3", "JavaScript", "TypeScript", "Framework 1", "Framework 2"]
+    },
+    "backend": {
+      "title": "Backend",
+      "items": ["Lenguaje 1", "Lenguaje 2", "Framework Backend", "APIs REST"]
+    },
+    "database": {
+      "title": "Bases de Datos",
+      "items": ["Base de Datos 1", "Base de Datos 2", "ORM"]
+    },
+    "tools": {
+      "title": "Herramientas",
+      "items": ["Git", "Docker", "CI/CD", "Herramienta 1", "Herramienta 2"]
+    },
+    "design": {
+      "title": "Diseño",
+      "items": ["UI/UX", "Responsive Design", "Accesibilidad Web"]
+    }
+  },
+  "languages": {
+    "items": [
+      {
+        "name": "Español",
+        "level": "Nativo"
+      },
+      {
+        "name": "Inglés",
+        "level": "B2 - Intermedio Alto"
+      }
+    ]
+  }
+}

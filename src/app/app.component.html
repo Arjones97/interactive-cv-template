@@ -1,0 +1,182 @@
+<!-- Navbar -->
+<nav class="cv-navbar no-print">
+  <div class="nav-content">
+    <div class="nav-left">
+      <button class="theme-toggle" (click)="toggleTheme()">
+        <i [class]="isDarkMode ? 'fas fa-sun' : 'fas fa-moon'"></i>
+        <span>{{ isDarkMode ? ('nav.lightMode' | translate) : ('nav.darkMode' | translate) }}</span>
+      </button>
+      
+      <button class="lang-toggle" (click)="toggleLanguage()">
+        <i class="fas fa-globe"></i>
+        <span>{{ 'nav.language' | translate }}</span>
+      </button>
+    </div>
+    
+    <div class="nav-actions">
+      <button class="pdf-button" (click)="downloadPDF()">
+        <i class="fas fa-download"></i>
+        <span>{{ 'nav.downloadPDF' | translate }}</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- CV Content -->
+<div class="cv-container" id="cv-container">
+  <div class="cv-content">
+    <!-- Header Section -->
+    <header class="cv-header">
+      <div class="header-info">
+        <h1 class="name">{{ 'header.name' | translate }}</h1>
+        <h2 class="title">{{ 'header.title' | translate }}</h2>
+        
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>{{ 'header.email' | translate }}</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <span>{{ 'header.phone' | translate }}</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>{{ 'header.location' | translate }}</span>
+          </div>
+        </div>
+        
+        <div class="social-links">
+          <a href="https://{{ 'header.linkedin' | translate }}" target="_blank" class="social-link">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="https://{{ 'header.github' | translate }}" target="_blank" class="social-link">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Profile Section -->
+    <section class="cv-section">
+      <h3 class="section-title">
+        <i class="fas fa-user"></i>
+        {{ 'sections.profile' | translate }}
+      </h3>
+      <p class="profile-description">{{ 'profile.description' | translate }}</p>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="cv-section">
+      <h3 class="section-title">
+        <i class="fas fa-briefcase"></i>
+        {{ 'sections.experience' | translate }}
+      </h3>
+      
+      <div class="timeline">
+        <div class="timeline-line"></div>
+        <div class="timeline-item" *ngFor="let exp of ('experience.items' | translate)">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="experience-header">
+              <div>
+                <h4 class="position">{{ exp.position }}</h4>
+                <p class="company">{{ exp.company }} • {{ exp.location }}</p>
+              </div>
+              <span class="period">{{ exp.period }}</span>
+            </div>
+            
+            <p class="description">{{ exp.description }}</p>
+            
+            <ul class="achievements">
+              <li *ngFor="let achievement of exp.achievements">{{ achievement }}</li>
+            </ul>
+            
+            <div class="technologies">
+              <span class="tech-tag" *ngFor="let tech of exp.technologies">{{ tech }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="cv-section">
+      <h3 class="section-title">
+        <i class="fas fa-graduation-cap"></i>
+        {{ 'sections.education' | translate }}
+      </h3>
+      
+      <div class="education-item" *ngFor="let edu of ('education.items' | translate)">
+        <div class="education-header">
+          <div>
+            <h4 class="degree">{{ edu.degree }}</h4>
+            <p class="institution">{{ edu.institution }} • {{ edu.location }}</p>
+          </div>
+          <span class="period">{{ edu.period }}</span>
+        </div>
+        <p class="description">{{ edu.description }}</p>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="cv-section">
+      <h3 class="section-title">
+        <i class="fas fa-code"></i>
+        {{ 'sections.skills' | translate }}
+      </h3>
+      
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h4 class="category-title">{{ ('skills.frontend' | translate).title }}</h4>
+          <div class="skill-tags">
+            <span class="skill-tag" *ngFor="let skill of ('skills.frontend' | translate).items">{{ skill }}</span>
+          </div>
+        </div>
+        
+        <div class="skill-category">
+          <h4 class="category-title">{{ ('skills.backend' | translate).title }}</h4>
+          <div class="skill-tags">
+            <span class="skill-tag" *ngFor="let skill of ('skills.backend' | translate).items">{{ skill }}</span>
+          </div>
+        </div>
+        
+        <div class="skill-category">
+          <h4 class="category-title">{{ ('skills.database' | translate).title }}</h4>
+          <div class="skill-tags">
+            <span class="skill-tag" *ngFor="let skill of ('skills.database' | translate).items">{{ skill }}</span>
+          </div>
+        </div>
+        
+        <div class="skill-category">
+          <h4 class="category-title">{{ ('skills.tools' | translate).title }}</h4>
+          <div class="skill-tags">
+            <span class="skill-tag" *ngFor="let skill of ('skills.tools' | translate).items">{{ skill }}</span>
+          </div>
+        </div>
+        
+        <div class="skill-category">
+          <h4 class="category-title">{{ ('skills.design' | translate).title }}</h4>
+          <div class="skill-tags">
+            <span class="skill-tag" *ngFor="let skill of ('skills.design' | translate).items">{{ skill }}</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Languages Section -->
+    <section class="cv-section">
+      <h3 class="section-title">
+        <i class="fas fa-language"></i>
+        {{ 'sections.languages' | translate }}
+      </h3>
+      
+      <div class="languages-grid">
+        <div class="language-item" *ngFor="let lang of ('languages.items' | translate)">
+          <span class="language-name">{{ lang.name }}</span>
+          <span class="language-level">{{ lang.level }}</span>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
